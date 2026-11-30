@@ -2,7 +2,7 @@
 manualId: "service-learning-paths"
 title: "AWS Service Learning Paths"
 locale: "en"
-releaseRef: "1.0.0"
+releaseRef: "1.1.0"
 ---
 
 # AWS Service Learning Paths

@@ -386,7 +386,7 @@ Guarded strategy port는 AWS client와 lifecycle을 노출하지 않고 상태�
 byte-size preflight, Jackson 3 adapter, `ByteArray` payload 지원은 현재
 동작이 아니라 후속 범위입니다.
 
-## Spring Modulith SNS/SQS 외부화 (1.0.0)
+## Spring Modulith SNS/SQS 외부화 (1.1.0)
 
 선택적 adapter는 등록한 Spring Modulith event를 SNS 또는 SQS로 외부화하고,
 SQS message를 local application event로 복원합니다. root BOM을 한 번 가져오고

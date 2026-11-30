@@ -2,7 +2,7 @@
 manualId: "service-learning-paths"
 title: "AWS Service별 학습 경로"
 locale: "ko"
-releaseRef: "1.0.0"
+releaseRef: "1.1.0"
 ---
 
 # AWS Service별 학습 경로

@@ -6,13 +6,13 @@ locale: "en"
 kind: "example"
 gradlePath: ":aws-ktor-sqs-examples"
 sourceDir: "examples/aws-ktor-sqs-examples"
-releaseRef: "1.0.0"
+releaseRef: "1.1.0"
 artifact: null
 ---
 
 # Ktor SQS Workshop
 
-> A runnable workshop grounded in the 1.0.0 release source.
+> A runnable workshop grounded in the 1.1.0 release source.
 
 ## Learning goal {#problem}
 
@@ -77,13 +77,13 @@ The in-memory received-message store is for inspection only. The workshop does n
 <!-- release-readme-diagrams:start -->
 ## Release diagrams {#release-diagrams}
 
-These diagrams are loaded directly from README assets published with the `1.0.0` release and pinned to its immutable commit. They describe this manual's released structure and runtime flows, not later Snapshot changes. Select a preview to open the SVG at the same release commit.
+These diagrams are loaded directly from README assets published with the `1.1.0` release and pinned to its immutable commit. They describe this manual's released structure and runtime flows, not later Snapshot changes. Select a preview to open the SVG at the same release commit.
 
 ### aws ktor sqs examples Architecture diagram
 
-[![aws ktor sqs examples Architecture diagram](https://raw.githubusercontent.com/bluetape4k/bluetape4k-aws/632e0f346b807c4d50e3195f7b2b72082def9460/docs/images/readme-diagrams/examples-aws-ktor-sqs-examples-architecture-01.png)](https://github.com/bluetape4k/bluetape4k-aws/blob/632e0f346b807c4d50e3195f7b2b72082def9460/docs/images/readme-diagrams/examples-aws-ktor-sqs-examples-architecture-01.svg)
+[![aws ktor sqs examples Architecture diagram](https://raw.githubusercontent.com/bluetape4k/bluetape4k-aws/bd271678c5a4dc16655280479c593894cfbb0cfa/docs/images/readme-diagrams/examples-aws-ktor-sqs-examples-architecture-01.png)](https://github.com/bluetape4k/bluetape4k-aws/blob/bd271678c5a4dc16655280479c593894cfbb0cfa/docs/images/readme-diagrams/examples-aws-ktor-sqs-examples-architecture-01.svg)
 
-_Release README: [`examples/aws-ktor-sqs-examples/README.md`](https://github.com/bluetape4k/bluetape4k-aws/blob/632e0f346b807c4d50e3195f7b2b72082def9460/examples/aws-ktor-sqs-examples/README.md)_
+_Release README: [`examples/aws-ktor-sqs-examples/README.md`](https://github.com/bluetape4k/bluetape4k-aws/blob/bd271678c5a4dc16655280479c593894cfbb0cfa/examples/aws-ktor-sqs-examples/README.md)_
 
 <!-- release-readme-diagrams:end -->
 

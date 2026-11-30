@@ -2,7 +2,7 @@
 manualId: "sdk-selection"
 title: "AWS Java SDK와 Kotlin SDK 선택"
 locale: "ko"
-releaseRef: "1.0.0"
+releaseRef: "1.1.0"
 ---
 
 # AWS Java SDK와 Kotlin SDK 선택

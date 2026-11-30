@@ -2,7 +2,7 @@
 manualId: "database-with-exposed"
 title: "AWS-backed Configuration to Exposed JDBC"
 locale: "en"
-releaseRef: "1.0.0"
+releaseRef: "1.1.0"
 ---
 
 # AWS-backed Configuration to Exposed JDBC

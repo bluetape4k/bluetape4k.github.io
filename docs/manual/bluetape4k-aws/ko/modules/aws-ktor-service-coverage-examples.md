@@ -6,13 +6,13 @@ locale: "ko"
 kind: "example"
 gradlePath: ":aws-ktor-service-coverage-examples"
 sourceDir: "examples/aws-ktor-service-coverage-examples"
-releaseRef: "1.0.0"
+releaseRef: "1.1.0"
 artifact: null
 ---
 
 # Ktor 서비스 커버리지 예제
 
-> 남은 AWS 서비스 플러그인을 실행하는 1.0.0 예제입니다.
+> 남은 AWS 서비스 플러그인을 실행하는 1.1.0 예제입니다.
 
 ## 학습 목표 {#problem}
 

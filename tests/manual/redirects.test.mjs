@@ -171,7 +171,7 @@ test('snapshot validation writes a sanitized provenance report and summary', asy
     'bluetape4k/bluetape4k-text',
   ]);
   const expectedLatest = new Map([
-    ['bluetape4k/bluetape4k-aws', '1.0'],
+    ['bluetape4k/bluetape4k-aws', '1.1'],
     ['bluetape4k/bluetape4k-dependencies', '2.0'],
     ['bluetape4k/bluetape4k-exposed', '2.0'],
     ['bluetape4k/bluetape4k-graph', '1.0'],

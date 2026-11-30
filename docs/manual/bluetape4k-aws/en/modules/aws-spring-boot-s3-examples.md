@@ -6,13 +6,13 @@ locale: "en"
 kind: "example"
 gradlePath: ":aws-spring-boot-s3-examples"
 sourceDir: "examples/aws-spring-boot-s3-examples"
-releaseRef: "1.0.0"
+releaseRef: "1.1.0"
 artifact: null
 ---
 
 # Spring Boot S3 Workshop
 
-> A runnable workshop grounded in the 1.0.0 release source.
+> A runnable workshop grounded in the 1.1.0 release source.
 
 ## Learning goal {#problem}
 
@@ -77,13 +77,13 @@ The deterministic KMS helper does not prove AWS KMS permissions or ciphertext be
 <!-- release-readme-diagrams:start -->
 ## Release diagrams {#release-diagrams}
 
-These diagrams are loaded directly from README assets published with the `1.0.0` release and pinned to its immutable commit. They describe this manual's released structure and runtime flows, not later Snapshot changes. Select a preview to open the SVG at the same release commit.
+These diagrams are loaded directly from README assets published with the `1.1.0` release and pinned to its immutable commit. They describe this manual's released structure and runtime flows, not later Snapshot changes. Select a preview to open the SVG at the same release commit.
 
 ### aws spring boot s3 examples Architecture diagram
 
-[![aws spring boot s3 examples Architecture diagram](https://raw.githubusercontent.com/bluetape4k/bluetape4k-aws/632e0f346b807c4d50e3195f7b2b72082def9460/docs/images/readme-diagrams/examples-aws-spring-boot-s3-examples-architecture-01.png)](https://github.com/bluetape4k/bluetape4k-aws/blob/632e0f346b807c4d50e3195f7b2b72082def9460/docs/images/readme-diagrams/examples-aws-spring-boot-s3-examples-architecture-01.svg)
+[![aws spring boot s3 examples Architecture diagram](https://raw.githubusercontent.com/bluetape4k/bluetape4k-aws/bd271678c5a4dc16655280479c593894cfbb0cfa/docs/images/readme-diagrams/examples-aws-spring-boot-s3-examples-architecture-01.png)](https://github.com/bluetape4k/bluetape4k-aws/blob/bd271678c5a4dc16655280479c593894cfbb0cfa/docs/images/readme-diagrams/examples-aws-spring-boot-s3-examples-architecture-01.svg)
 
-_Release README: [`examples/aws-spring-boot-s3-examples/README.md`](https://github.com/bluetape4k/bluetape4k-aws/blob/632e0f346b807c4d50e3195f7b2b72082def9460/examples/aws-spring-boot-s3-examples/README.md)_
+_Release README: [`examples/aws-spring-boot-s3-examples/README.md`](https://github.com/bluetape4k/bluetape4k-aws/blob/bd271678c5a4dc16655280479c593894cfbb0cfa/examples/aws-spring-boot-s3-examples/README.md)_
 
 <!-- release-readme-diagrams:end -->
 

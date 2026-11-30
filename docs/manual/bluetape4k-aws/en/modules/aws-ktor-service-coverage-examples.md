@@ -6,13 +6,13 @@ locale: "en"
 kind: "example"
 gradlePath: ":aws-ktor-service-coverage-examples"
 sourceDir: "examples/aws-ktor-service-coverage-examples"
-releaseRef: "1.0.0"
+releaseRef: "1.1.0"
 artifact: null
 ---
 
 # Ktor Service Coverage Examples
 
-> A runnable 1.0.0 example for the remaining AWS service plugins.
+> A runnable 1.1.0 example for the remaining AWS service plugins.
 
 ## Learning goal {#problem}
 
