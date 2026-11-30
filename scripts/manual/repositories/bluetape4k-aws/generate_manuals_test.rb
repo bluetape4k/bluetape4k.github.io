@@ -66,7 +66,7 @@ class GenerateManualsTest < Minitest::Test
       FileUtils.mkdir_p(template_root)
       FileUtils.cp_r(Dir[File.expand_path("../../../../docs/manual/bluetape4k-aws/templates/*.md", __dir__)], template_root)
       manifest = File.join(root, "docs/manual/manifest.yaml")
-      File.write(manifest, YAML.dump({ "modules" => %w[library example].map { |kind| entry(kind) } }))
+      File.write(manifest, YAML.dump({ "releaseRef" => "0.4.0", "modules" => %w[library example].map { |kind| entry(kind) } }))
 
       ManualDocs::ManualGenerator.new(repository_root: root, manifest_path: manifest).generate
 
@@ -159,7 +159,7 @@ class GenerateManualsTest < Minitest::Test
       File.write(File.join(template_root, "#{name}.md"), fixture_template("#{name}-template"))
     end
     manifest = File.join(root, "docs/manual/manifest.yaml")
-    File.write(manifest, YAML.dump({ "modules" => entries }))
+    File.write(manifest, YAML.dump({ "releaseRef" => "0.4.0", "modules" => entries }))
     ManualDocs::ManualGenerator.new(repository_root: root, manifest_path: manifest)
   end
 
@@ -186,7 +186,7 @@ class GenerateManualsTest < Minitest::Test
       kind: "{{kind}}"
       gradlePath: "{{gradlePath}}"
       sourceDir: "{{sourceDir}}"
-      releaseRef: "0.4.0"
+      releaseRef: "{{releaseRef}}"
       artifact: {{artifact}}
       ---
       {{heading_problem}} {#problem}

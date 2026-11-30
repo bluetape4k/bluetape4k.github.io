@@ -7,7 +7,7 @@ if central
   require_relative "../../lib/central_release_support"
   require_relative "manual_contract"
   begin
-    options = CentralReleaseSupport.parse(ARGV, slug: "aws", expected_tag: "1.0.0", expected_sha: "632e0f346b807c4d50e3195f7b2b72082def9460")
+    options = CentralReleaseSupport.parse(ARGV, slug: "aws", expected_tag: "1.1.0", expected_sha: "bd271678c5a4dc16655280479c593894cfbb0cfa")
     inventory = CentralReleaseSupport.ensure_inventory(options, slug: "aws")
     errors = ManualDocs::ReleaseContract.new(
       repository_root: options.code_root, manual_root: options.manual_root,

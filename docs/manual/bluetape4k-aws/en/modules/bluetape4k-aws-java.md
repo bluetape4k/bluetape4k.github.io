@@ -6,13 +6,13 @@ locale: "en"
 kind: "library"
 gradlePath: ":bluetape4k-aws-java"
 sourceDir: "aws-java"
-releaseRef: "1.0.0"
+releaseRef: "1.1.0"
 artifact: io.github.bluetape4k.aws:bluetape4k-aws-java
 ---
 
 # AWS SDK for Java v2 Extensions
 
-> Library manual grounded in the 1.0.0 release source.
+> Library manual grounded in the 1.1.0 release source.
 
 ## Problem {#problem}
 
@@ -410,25 +410,25 @@ The artifact does not bring every AWS service SDK at runtime. Coroutine helpers 
 <!-- release-readme-diagrams:start -->
 ## Release diagrams {#release-diagrams}
 
-These diagrams are loaded directly from README assets published with the `1.0.0` release and pinned to its immutable commit. They describe this manual's released structure and runtime flows, not later Snapshot changes. Select a preview to open the SVG at the same release commit.
+These diagrams are loaded directly from README assets published with the `1.1.0` release and pinned to its immutable commit. They describe this manual's released structure and runtime flows, not later Snapshot changes. Select a preview to open the SVG at the same release commit.
 
 ### AWS Java architecture diagram
 
-[![AWS Java architecture diagram](https://raw.githubusercontent.com/bluetape4k/bluetape4k-aws/632e0f346b807c4d50e3195f7b2b72082def9460/docs/images/readme-diagrams/aws-java-architecture-01.png)](https://github.com/bluetape4k/bluetape4k-aws/blob/632e0f346b807c4d50e3195f7b2b72082def9460/docs/images/readme-diagrams/aws-java-architecture-01.svg)
+[![AWS Java architecture diagram](https://raw.githubusercontent.com/bluetape4k/bluetape4k-aws/bd271678c5a4dc16655280479c593894cfbb0cfa/docs/images/readme-diagrams/aws-java-architecture-01.png)](https://github.com/bluetape4k/bluetape4k-aws/blob/bd271678c5a4dc16655280479c593894cfbb0cfa/docs/images/readme-diagrams/aws-java-architecture-01.svg)
 
-_Release README: [`aws-java/README.md`](https://github.com/bluetape4k/bluetape4k-aws/blob/632e0f346b807c4d50e3195f7b2b72082def9460/aws-java/README.md)_
+_Release README: [`aws-java/README.md`](https://github.com/bluetape4k/bluetape4k-aws/blob/bd271678c5a4dc16655280479c593894cfbb0cfa/aws-java/README.md)_
 
 ### AWS Java operation flow diagram
 
-[![AWS Java operation flow diagram](https://raw.githubusercontent.com/bluetape4k/bluetape4k-aws/632e0f346b807c4d50e3195f7b2b72082def9460/docs/images/readme-diagrams/aws-java-flow-02.png)](https://github.com/bluetape4k/bluetape4k-aws/blob/632e0f346b807c4d50e3195f7b2b72082def9460/docs/images/readme-diagrams/aws-java-flow-02.svg)
+[![AWS Java operation flow diagram](https://raw.githubusercontent.com/bluetape4k/bluetape4k-aws/bd271678c5a4dc16655280479c593894cfbb0cfa/docs/images/readme-diagrams/aws-java-flow-02.png)](https://github.com/bluetape4k/bluetape4k-aws/blob/bd271678c5a4dc16655280479c593894cfbb0cfa/docs/images/readme-diagrams/aws-java-flow-02.svg)
 
-_Release README: [`aws-java/README.md`](https://github.com/bluetape4k/bluetape4k-aws/blob/632e0f346b807c4d50e3195f7b2b72082def9460/aws-java/README.md)_
+_Release README: [`aws-java/README.md`](https://github.com/bluetape4k/bluetape4k-aws/blob/bd271678c5a4dc16655280479c593894cfbb0cfa/aws-java/README.md)_
 
 ### AWS Java coroutine sequence diagram
 
-[![AWS Java coroutine sequence diagram](https://raw.githubusercontent.com/bluetape4k/bluetape4k-aws/632e0f346b807c4d50e3195f7b2b72082def9460/docs/images/readme-diagrams/aws-java-sequence-03.png)](https://github.com/bluetape4k/bluetape4k-aws/blob/632e0f346b807c4d50e3195f7b2b72082def9460/docs/images/readme-diagrams/aws-java-sequence-03.svg)
+[![AWS Java coroutine sequence diagram](https://raw.githubusercontent.com/bluetape4k/bluetape4k-aws/bd271678c5a4dc16655280479c593894cfbb0cfa/docs/images/readme-diagrams/aws-java-sequence-03.png)](https://github.com/bluetape4k/bluetape4k-aws/blob/bd271678c5a4dc16655280479c593894cfbb0cfa/docs/images/readme-diagrams/aws-java-sequence-03.svg)
 
-_Release README: [`aws-java/README.md`](https://github.com/bluetape4k/bluetape4k-aws/blob/632e0f346b807c4d50e3195f7b2b72082def9460/aws-java/README.md)_
+_Release README: [`aws-java/README.md`](https://github.com/bluetape4k/bluetape4k-aws/blob/bd271678c5a4dc16655280479c593894cfbb0cfa/aws-java/README.md)_
 
 <!-- release-readme-diagrams:end -->
 

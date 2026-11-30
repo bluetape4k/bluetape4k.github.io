@@ -491,7 +491,7 @@
       "en",
       "ko"
     ],
-    "manualVersion": "1.0",
+    "manualVersion": "1.1",
     "migratedFrom": {
       "manualLastCommit": "967d3711d4d5f8016ab86ccc00f26206d00b1d56",
       "path": "docs/manual",
@@ -502,8 +502,8 @@
     "sourceRoot": "docs/manual/bluetape4k-aws",
     "toolingRoot": "scripts/manual/repositories/bluetape4k-aws"
   },
-  "releaseCommit": "632e0f346b807c4d50e3195f7b2b72082def9460",
-  "releaseRef": "1.0.0",
+  "releaseCommit": "bd271678c5a4dc16655280479c593894cfbb0cfa",
+  "releaseRef": "1.1.0",
   "repository": "bluetape4k/bluetape4k-aws",
   "schemaVersion": 2
 }

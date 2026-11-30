@@ -2,7 +2,7 @@
 manualId: "spring-vs-ktor"
 title: "AWS 연동에서 Spring Boot와 Ktor 선택"
 locale: "ko"
-releaseRef: "1.0.0"
+releaseRef: "1.1.0"
 ---
 
 # AWS 연동에서 Spring Boot와 Ktor 선택

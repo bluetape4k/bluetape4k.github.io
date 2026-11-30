@@ -2,7 +2,7 @@
 manualId: "database-with-exposed"
 title: "AWS 설정을 Exposed JDBC로 연결하기"
 locale: "ko"
-releaseRef: "1.0.0"
+releaseRef: "1.1.0"
 ---
 
 # AWS 설정을 Exposed JDBC로 연결하기

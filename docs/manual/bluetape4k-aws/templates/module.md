@@ -6,7 +6,7 @@ locale: "{{locale}}"
 kind: "{{kind}}"
 gradlePath: "{{gradlePath}}"
 sourceDir: "{{sourceDir}}"
-releaseRef: "1.0.0"
+releaseRef: "{{releaseRef}}"
 artifact: {{artifact}}
 ---
 
