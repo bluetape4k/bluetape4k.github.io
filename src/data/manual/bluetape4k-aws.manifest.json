@@ -1,6 +1,6 @@
 {
-  "authoringSourceRef": "aad132317a18455b7940c35eff9ddf51b6123272",
-  "minorVersion": "1.0",
+  "authoringSourceRef": "b62a441668b173fa5ba1f58aa3a0bebe6237024d",
+  "minorVersion": "1.1",
   "modules": [
     {
       "artifact": null,
@@ -13,8 +13,8 @@
       "ko": "ko/modules/aws-ktor-dynamodb-examples.md",
       "layer": "learn",
       "routes": {
-        "en": "/manual/bluetape4k-aws/1.0/modules/aws-ktor-dynamodb-examples/",
-        "ko": "/ko/manual/bluetape4k-aws/1.0/modules/aws-ktor-dynamodb-examples/"
+        "en": "/manual/bluetape4k-aws/1.1/modules/aws-ktor-dynamodb-examples/",
+        "ko": "/ko/manual/bluetape4k-aws/1.1/modules/aws-ktor-dynamodb-examples/"
       },
       "sourceDir": "examples/aws-ktor-dynamodb-examples",
       "sourcePaths": [
@@ -41,8 +41,8 @@
       "ko": "ko/modules/aws-ktor-exposed-examples.md",
       "layer": "learn",
       "routes": {
-        "en": "/manual/bluetape4k-aws/1.0/modules/aws-ktor-exposed-examples/",
-        "ko": "/ko/manual/bluetape4k-aws/1.0/modules/aws-ktor-exposed-examples/"
+        "en": "/manual/bluetape4k-aws/1.1/modules/aws-ktor-exposed-examples/",
+        "ko": "/ko/manual/bluetape4k-aws/1.1/modules/aws-ktor-exposed-examples/"
       },
       "sourceDir": "examples/aws-ktor-exposed-examples",
       "sourcePaths": [
@@ -69,8 +69,8 @@
       "ko": "ko/modules/aws-ktor-s3-examples.md",
       "layer": "learn",
       "routes": {
-        "en": "/manual/bluetape4k-aws/1.0/modules/aws-ktor-s3-examples/",
-        "ko": "/ko/manual/bluetape4k-aws/1.0/modules/aws-ktor-s3-examples/"
+        "en": "/manual/bluetape4k-aws/1.1/modules/aws-ktor-s3-examples/",
+        "ko": "/ko/manual/bluetape4k-aws/1.1/modules/aws-ktor-s3-examples/"
       },
       "sourceDir": "examples/aws-ktor-s3-examples",
       "sourcePaths": [
@@ -97,8 +97,8 @@
       "ko": "ko/modules/aws-ktor-service-coverage-examples.md",
       "layer": "learn",
       "routes": {
-        "en": "/manual/bluetape4k-aws/1.0/modules/aws-ktor-service-coverage-examples/",
-        "ko": "/ko/manual/bluetape4k-aws/1.0/modules/aws-ktor-service-coverage-examples/"
+        "en": "/manual/bluetape4k-aws/1.1/modules/aws-ktor-service-coverage-examples/",
+        "ko": "/ko/manual/bluetape4k-aws/1.1/modules/aws-ktor-service-coverage-examples/"
       },
       "sourceDir": "examples/aws-ktor-service-coverage-examples",
       "sourcePaths": [
@@ -125,8 +125,8 @@
       "ko": "ko/modules/aws-ktor-sqs-examples.md",
       "layer": "learn",
       "routes": {
-        "en": "/manual/bluetape4k-aws/1.0/modules/aws-ktor-sqs-examples/",
-        "ko": "/ko/manual/bluetape4k-aws/1.0/modules/aws-ktor-sqs-examples/"
+        "en": "/manual/bluetape4k-aws/1.1/modules/aws-ktor-sqs-examples/",
+        "ko": "/ko/manual/bluetape4k-aws/1.1/modules/aws-ktor-sqs-examples/"
       },
       "sourceDir": "examples/aws-ktor-sqs-examples",
       "sourcePaths": [
@@ -153,8 +153,8 @@
       "ko": "ko/modules/aws-spring-boot-dynamodb-examples.md",
       "layer": "learn",
       "routes": {
-        "en": "/manual/bluetape4k-aws/1.0/modules/aws-spring-boot-dynamodb-examples/",
-        "ko": "/ko/manual/bluetape4k-aws/1.0/modules/aws-spring-boot-dynamodb-examples/"
+        "en": "/manual/bluetape4k-aws/1.1/modules/aws-spring-boot-dynamodb-examples/",
+        "ko": "/ko/manual/bluetape4k-aws/1.1/modules/aws-spring-boot-dynamodb-examples/"
       },
       "sourceDir": "examples/aws-spring-boot-dynamodb-examples",
       "sourcePaths": [
@@ -182,8 +182,8 @@
       "ko": "ko/modules/aws-spring-boot-exposed-examples.md",
       "layer": "learn",
       "routes": {
-        "en": "/manual/bluetape4k-aws/1.0/modules/aws-spring-boot-exposed-examples/",
-        "ko": "/ko/manual/bluetape4k-aws/1.0/modules/aws-spring-boot-exposed-examples/"
+        "en": "/manual/bluetape4k-aws/1.1/modules/aws-spring-boot-exposed-examples/",
+        "ko": "/ko/manual/bluetape4k-aws/1.1/modules/aws-spring-boot-exposed-examples/"
       },
       "sourceDir": "examples/aws-spring-boot-exposed-examples",
       "sourcePaths": [
@@ -210,8 +210,8 @@
       "ko": "ko/modules/aws-spring-boot-s3-examples.md",
       "layer": "learn",
       "routes": {
-        "en": "/manual/bluetape4k-aws/1.0/modules/aws-spring-boot-s3-examples/",
-        "ko": "/ko/manual/bluetape4k-aws/1.0/modules/aws-spring-boot-s3-examples/"
+        "en": "/manual/bluetape4k-aws/1.1/modules/aws-spring-boot-s3-examples/",
+        "ko": "/ko/manual/bluetape4k-aws/1.1/modules/aws-spring-boot-s3-examples/"
       },
       "sourceDir": "examples/aws-spring-boot-s3-examples",
       "sourcePaths": [
@@ -238,8 +238,8 @@
       "ko": "ko/modules/aws-spring-boot-sqs-examples.md",
       "layer": "learn",
       "routes": {
-        "en": "/manual/bluetape4k-aws/1.0/modules/aws-spring-boot-sqs-examples/",
-        "ko": "/ko/manual/bluetape4k-aws/1.0/modules/aws-spring-boot-sqs-examples/"
+        "en": "/manual/bluetape4k-aws/1.1/modules/aws-spring-boot-sqs-examples/",
+        "ko": "/ko/manual/bluetape4k-aws/1.1/modules/aws-spring-boot-sqs-examples/"
       },
       "sourceDir": "examples/aws-spring-boot-sqs-examples",
       "sourcePaths": [
@@ -266,8 +266,8 @@
       "ko": "ko/modules/bluetape4k-aws-bom.md",
       "layer": "build",
       "routes": {
-        "en": "/manual/bluetape4k-aws/1.0/modules/bluetape4k-aws-bom/",
-        "ko": "/ko/manual/bluetape4k-aws/1.0/modules/bluetape4k-aws-bom/"
+        "en": "/manual/bluetape4k-aws/1.1/modules/bluetape4k-aws-bom/",
+        "ko": "/ko/manual/bluetape4k-aws/1.1/modules/bluetape4k-aws-bom/"
       },
       "sourceDir": "bom",
       "sourcePaths": [],
@@ -286,8 +286,8 @@
           "id": "database-settings",
           "ko": "ko/modules/bluetape4k-aws-exposed/database-settings.md",
           "routes": {
-            "en": "/manual/bluetape4k-aws/1.0/modules/bluetape4k-aws-exposed/database-settings/",
-            "ko": "/ko/manual/bluetape4k-aws/1.0/modules/bluetape4k-aws-exposed/database-settings/"
+            "en": "/manual/bluetape4k-aws/1.1/modules/bluetape4k-aws-exposed/database-settings/",
+            "ko": "/ko/manual/bluetape4k-aws/1.1/modules/bluetape4k-aws-exposed/database-settings/"
           }
         },
         {
@@ -295,8 +295,8 @@
           "id": "rds-iam-and-hikari",
           "ko": "ko/modules/bluetape4k-aws-exposed/rds-iam-and-hikari.md",
           "routes": {
-            "en": "/manual/bluetape4k-aws/1.0/modules/bluetape4k-aws-exposed/rds-iam-and-hikari/",
-            "ko": "/ko/manual/bluetape4k-aws/1.0/modules/bluetape4k-aws-exposed/rds-iam-and-hikari/"
+            "en": "/manual/bluetape4k-aws/1.1/modules/bluetape4k-aws-exposed/rds-iam-and-hikari/",
+            "ko": "/ko/manual/bluetape4k-aws/1.1/modules/bluetape4k-aws-exposed/rds-iam-and-hikari/"
           }
         },
         {
@@ -304,8 +304,8 @@
           "id": "transaction-boundaries",
           "ko": "ko/modules/bluetape4k-aws-exposed/transaction-boundaries.md",
           "routes": {
-            "en": "/manual/bluetape4k-aws/1.0/modules/bluetape4k-aws-exposed/transaction-boundaries/",
-            "ko": "/ko/manual/bluetape4k-aws/1.0/modules/bluetape4k-aws-exposed/transaction-boundaries/"
+            "en": "/manual/bluetape4k-aws/1.1/modules/bluetape4k-aws-exposed/transaction-boundaries/",
+            "ko": "/ko/manual/bluetape4k-aws/1.1/modules/bluetape4k-aws-exposed/transaction-boundaries/"
           }
         }
       ],
@@ -317,8 +317,8 @@
       "ko": "ko/modules/bluetape4k-aws-exposed.md",
       "layer": "build",
       "routes": {
-        "en": "/manual/bluetape4k-aws/1.0/modules/bluetape4k-aws-exposed/",
-        "ko": "/ko/manual/bluetape4k-aws/1.0/modules/bluetape4k-aws-exposed/"
+        "en": "/manual/bluetape4k-aws/1.1/modules/bluetape4k-aws-exposed/",
+        "ko": "/ko/manual/bluetape4k-aws/1.1/modules/bluetape4k-aws-exposed/"
       },
       "sourceDir": "aws-exposed",
       "sourcePaths": [
@@ -345,8 +345,8 @@
           "id": "client-lifecycle",
           "ko": "ko/modules/bluetape4k-aws-java/client-lifecycle.md",
           "routes": {
-            "en": "/manual/bluetape4k-aws/1.0/modules/bluetape4k-aws-java/client-lifecycle/",
-            "ko": "/ko/manual/bluetape4k-aws/1.0/modules/bluetape4k-aws-java/client-lifecycle/"
+            "en": "/manual/bluetape4k-aws/1.1/modules/bluetape4k-aws-java/client-lifecycle/",
+            "ko": "/ko/manual/bluetape4k-aws/1.1/modules/bluetape4k-aws-java/client-lifecycle/"
           }
         },
         {
@@ -354,8 +354,8 @@
           "id": "sync-async-coroutines",
           "ko": "ko/modules/bluetape4k-aws-java/sync-async-coroutines.md",
           "routes": {
-            "en": "/manual/bluetape4k-aws/1.0/modules/bluetape4k-aws-java/sync-async-coroutines/",
-            "ko": "/ko/manual/bluetape4k-aws/1.0/modules/bluetape4k-aws-java/sync-async-coroutines/"
+            "en": "/manual/bluetape4k-aws/1.1/modules/bluetape4k-aws-java/sync-async-coroutines/",
+            "ko": "/ko/manual/bluetape4k-aws/1.1/modules/bluetape4k-aws-java/sync-async-coroutines/"
           }
         },
         {
@@ -363,8 +363,8 @@
           "id": "service-patterns",
           "ko": "ko/modules/bluetape4k-aws-java/service-patterns.md",
           "routes": {
-            "en": "/manual/bluetape4k-aws/1.0/modules/bluetape4k-aws-java/service-patterns/",
-            "ko": "/ko/manual/bluetape4k-aws/1.0/modules/bluetape4k-aws-java/service-patterns/"
+            "en": "/manual/bluetape4k-aws/1.1/modules/bluetape4k-aws-java/service-patterns/",
+            "ko": "/ko/manual/bluetape4k-aws/1.1/modules/bluetape4k-aws-java/service-patterns/"
           }
         }
       ],
@@ -376,8 +376,8 @@
       "ko": "ko/modules/bluetape4k-aws-java.md",
       "layer": "build",
       "routes": {
-        "en": "/manual/bluetape4k-aws/1.0/modules/bluetape4k-aws-java/",
-        "ko": "/ko/manual/bluetape4k-aws/1.0/modules/bluetape4k-aws-java/"
+        "en": "/manual/bluetape4k-aws/1.1/modules/bluetape4k-aws-java/",
+        "ko": "/ko/manual/bluetape4k-aws/1.1/modules/bluetape4k-aws-java/"
       },
       "sourceDir": "aws-java",
       "sourcePaths": [
@@ -411,8 +411,8 @@
       "ko": "ko/modules/bluetape4k-aws-kotlin.md",
       "layer": "build",
       "routes": {
-        "en": "/manual/bluetape4k-aws/1.0/modules/bluetape4k-aws-kotlin/",
-        "ko": "/ko/manual/bluetape4k-aws/1.0/modules/bluetape4k-aws-kotlin/"
+        "en": "/manual/bluetape4k-aws/1.1/modules/bluetape4k-aws-kotlin/",
+        "ko": "/ko/manual/bluetape4k-aws/1.1/modules/bluetape4k-aws-kotlin/"
       },
       "sourceDir": "aws-kotlin",
       "sourcePaths": [
@@ -440,8 +440,8 @@
           "id": "client-and-sigv4",
           "ko": "ko/modules/bluetape4k-aws-ktor/client-and-sigv4.md",
           "routes": {
-            "en": "/manual/bluetape4k-aws/1.0/modules/bluetape4k-aws-ktor/client-and-sigv4/",
-            "ko": "/ko/manual/bluetape4k-aws/1.0/modules/bluetape4k-aws-ktor/client-and-sigv4/"
+            "en": "/manual/bluetape4k-aws/1.1/modules/bluetape4k-aws-ktor/client-and-sigv4/",
+            "ko": "/ko/manual/bluetape4k-aws/1.1/modules/bluetape4k-aws-ktor/client-and-sigv4/"
           }
         },
         {
@@ -449,8 +449,8 @@
           "id": "service-plugins",
           "ko": "ko/modules/bluetape4k-aws-ktor/service-plugins.md",
           "routes": {
-            "en": "/manual/bluetape4k-aws/1.0/modules/bluetape4k-aws-ktor/service-plugins/",
-            "ko": "/ko/manual/bluetape4k-aws/1.0/modules/bluetape4k-aws-ktor/service-plugins/"
+            "en": "/manual/bluetape4k-aws/1.1/modules/bluetape4k-aws-ktor/service-plugins/",
+            "ko": "/ko/manual/bluetape4k-aws/1.1/modules/bluetape4k-aws-ktor/service-plugins/"
           }
         },
         {
@@ -458,8 +458,8 @@
           "id": "runtime-lifecycle",
           "ko": "ko/modules/bluetape4k-aws-ktor/runtime-lifecycle.md",
           "routes": {
-            "en": "/manual/bluetape4k-aws/1.0/modules/bluetape4k-aws-ktor/runtime-lifecycle/",
-            "ko": "/ko/manual/bluetape4k-aws/1.0/modules/bluetape4k-aws-ktor/runtime-lifecycle/"
+            "en": "/manual/bluetape4k-aws/1.1/modules/bluetape4k-aws-ktor/runtime-lifecycle/",
+            "ko": "/ko/manual/bluetape4k-aws/1.1/modules/bluetape4k-aws-ktor/runtime-lifecycle/"
           }
         }
       ],
@@ -471,8 +471,8 @@
       "ko": "ko/modules/bluetape4k-aws-ktor.md",
       "layer": "build",
       "routes": {
-        "en": "/manual/bluetape4k-aws/1.0/modules/bluetape4k-aws-ktor/",
-        "ko": "/ko/manual/bluetape4k-aws/1.0/modules/bluetape4k-aws-ktor/"
+        "en": "/manual/bluetape4k-aws/1.1/modules/bluetape4k-aws-ktor/",
+        "ko": "/ko/manual/bluetape4k-aws/1.1/modules/bluetape4k-aws-ktor/"
       },
       "sourceDir": "aws-ktor",
       "sourcePaths": [
@@ -502,8 +502,8 @@
           "id": "auto-configuration",
           "ko": "ko/modules/bluetape4k-aws-spring-boot/auto-configuration.md",
           "routes": {
-            "en": "/manual/bluetape4k-aws/1.0/modules/bluetape4k-aws-spring-boot/auto-configuration/",
-            "ko": "/ko/manual/bluetape4k-aws/1.0/modules/bluetape4k-aws-spring-boot/auto-configuration/"
+            "en": "/manual/bluetape4k-aws/1.1/modules/bluetape4k-aws-spring-boot/auto-configuration/",
+            "ko": "/ko/manual/bluetape4k-aws/1.1/modules/bluetape4k-aws-spring-boot/auto-configuration/"
           }
         },
         {
@@ -511,8 +511,8 @@
           "id": "storage-and-messaging",
           "ko": "ko/modules/bluetape4k-aws-spring-boot/storage-and-messaging.md",
           "routes": {
-            "en": "/manual/bluetape4k-aws/1.0/modules/bluetape4k-aws-spring-boot/storage-and-messaging/",
-            "ko": "/ko/manual/bluetape4k-aws/1.0/modules/bluetape4k-aws-spring-boot/storage-and-messaging/"
+            "en": "/manual/bluetape4k-aws/1.1/modules/bluetape4k-aws-spring-boot/storage-and-messaging/",
+            "ko": "/ko/manual/bluetape4k-aws/1.1/modules/bluetape4k-aws-spring-boot/storage-and-messaging/"
           }
         },
         {
@@ -520,8 +520,8 @@
           "id": "runtime-operations",
           "ko": "ko/modules/bluetape4k-aws-spring-boot/runtime-operations.md",
           "routes": {
-            "en": "/manual/bluetape4k-aws/1.0/modules/bluetape4k-aws-spring-boot/runtime-operations/",
-            "ko": "/ko/manual/bluetape4k-aws/1.0/modules/bluetape4k-aws-spring-boot/runtime-operations/"
+            "en": "/manual/bluetape4k-aws/1.1/modules/bluetape4k-aws-spring-boot/runtime-operations/",
+            "ko": "/ko/manual/bluetape4k-aws/1.1/modules/bluetape4k-aws-spring-boot/runtime-operations/"
           }
         }
       ],
@@ -533,8 +533,8 @@
       "ko": "ko/modules/bluetape4k-aws-spring-boot.md",
       "layer": "build",
       "routes": {
-        "en": "/manual/bluetape4k-aws/1.0/modules/bluetape4k-aws-spring-boot/",
-        "ko": "/ko/manual/bluetape4k-aws/1.0/modules/bluetape4k-aws-spring-boot/"
+        "en": "/manual/bluetape4k-aws/1.1/modules/bluetape4k-aws-spring-boot/",
+        "ko": "/ko/manual/bluetape4k-aws/1.1/modules/bluetape4k-aws-spring-boot/"
       },
       "sourceDir": "aws-spring-boot",
       "sourcePaths": [
@@ -597,10 +597,10 @@
       ]
     }
   },
-  "releaseCommit": "632e0f346b807c4d50e3195f7b2b72082def9460",
-  "releaseRef": "1.0.0",
+  "releaseCommit": "bd271678c5a4dc16655280479c593894cfbb0cfa",
+  "releaseRef": "1.1.0",
   "repository": "bluetape4k/bluetape4k-aws",
   "repositorySlug": "bluetape4k-aws",
   "schemaVersion": 2,
-  "sourceCommit": "632e0f346b807c4d50e3195f7b2b72082def9460"
+  "sourceCommit": "6c1ac6b59551c45fe4ad91cbd32b272ee7ceef3a"
 }
